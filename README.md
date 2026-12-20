@@ -21,3 +21,5 @@
 | S No. | Pull Request Title | Type  | Status |
 |-------|--------------------|-----------|--------|
 | 1     | [fix: improve validation across returns functions](https://github.com/pranshu05/pgQuant/pull/52) | enhancement | Merged |
+| 2     | [docs: document returns validation behavior](https://github.com/pranshu05/pgQuant/pull/74) | Documentation | Merged |
+
