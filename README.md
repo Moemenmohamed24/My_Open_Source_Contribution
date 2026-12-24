@@ -22,4 +22,4 @@
 |-------|--------------------|-----------|--------|
 | 1     | [fix: improve validation across returns functions](https://github.com/pranshu05/pgQuant/pull/52) | enhancement | Merged |
 | 2     | [docs: document returns validation behavior](https://github.com/pranshu05/pgQuant/pull/74) | Documentation | Merged |
-
+| 3     | [fix: improve validation across risk functions](https://github.com/pranshu05/pgQuant/pull/124) | enhancement | Merged |
